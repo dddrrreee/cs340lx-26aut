@@ -1,0 +1,9 @@
+arm_64bit=0
+start_file=start_cd.elf
+fixup_file=fixup_cd.dat
+kernel=kernel.img
+kernel_address=0x8000
+enable_uart=1
+core_freq=250
+gpu_mem=16
+device_tree=
