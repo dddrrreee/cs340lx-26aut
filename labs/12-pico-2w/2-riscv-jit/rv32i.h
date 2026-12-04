@@ -53,6 +53,8 @@ static inline uint32_t riscv_sw(uint32_t rs2, uint32_t rs1, int32_t imm12) {
     unimplemented();
 }
 
+// src = address of this jal instruction (where you're jumping from)
+// dst = target address (where you're jumping to)
 static inline uint32_t riscv_jal(uint32_t rd, uint32_t src, uint32_t dst) {
     // TODO: compute pc-relative offset (dst - src) and encode with riscv_jtype
     unimplemented();
