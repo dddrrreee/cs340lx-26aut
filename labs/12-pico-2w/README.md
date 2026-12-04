@@ -1,6 +1,6 @@
-# Raspberry Pi Pico 2 W (RP2350, RISC-V, and PIO)
+# Raspberry Pi Pico 2 W (Lab by Gabe Berger)
 
-*(Builds on [Max Cura's CS240LX Pico 2 lab](https://github.com/dddrrreee/cs240lx-25spr/tree/main/labs/17-pico-2).)*
+*(RP2350, Hazard3 RISC-V, and PIO. Builds on [Max Cura's CS240LX Pico 2 lab](https://github.com/dddrrreee/cs240lx-25spr/tree/main/labs/17-pico-2).)*
 
 In this lab, we'll be getting started with the Raspberry Pi Pico 2 W. It's a dual-mode processor, which basically means that it has both ARM and RISC-V CPUs that we can decide to use. For this lab, we'll be using the RISC-V one, which is called the Hazard3, along with the RP2350's Programmable I/O (PIO) blocks.
 
